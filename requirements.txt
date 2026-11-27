@@ -1,0 +1,14 @@
+transformers
+sentence-transformers
+gensim
+scikit-learn
+spacy
+pdfplumber
+plotly
+nltk
+termcolor
+kagglehub
+torch
+numpy
+pandas
+tqdm
